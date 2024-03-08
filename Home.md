@@ -8,7 +8,7 @@
 ## Project Overview
 
 This program is a comprehensive solution designed for Thneed Inc. to efficiently manage its customer base and orders through an interactive graphical user interface (GUI). The application facilitates meticulous tracking of customer details along with their current and past orders, ensuring a seamless operational flow from order placement to fulfillment.
-> For more information, course assignment requirements, and detailed documentation, please visit the [project Wiki](https://github.com/leyla-gulsen/I311_project_part1/wiki).
+> For more information, please see [course assignment requirements](https://github.com/leyla-gulsen/I311_project_part1/wiki/Course-Assignment-Description) and [documentation](https://github.com/leyla-gulsen/I311_project_part1/wiki/Documentation) within this wiki.
 
 ### Learning Objectives
 - Understand the fundamentals of the Java language
