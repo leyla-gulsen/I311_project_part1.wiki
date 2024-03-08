@@ -1,5 +1,5 @@
 # Course Assignment Description: Part 1 <br>
-> For this project's part 2 assignment description, see the part 2 [project wiki](https://github.com/leyla-gulsen/I311_project_part2/wiki)
+> For this project's part 2 assignment description, see the part 2 [project wiki](https://github.com/leyla-gulsen/I311_project_part2/wiki).
 ## Overview <br>
 * Create a program that allows a business (Thneed Inc.) to keep track of customers and orders.
 * There will be Customer objects that will indicate the name, address and phone number of the customer, along with a list of current and past orders.
