@@ -22,7 +22,7 @@ ThneedEditDateWindowController(): this was supposed to load a pop up and display
 <br><br>
 ThneedViewCustomerWindowController(): This was supposed to load a pop up window that displayed the customer information from the selected order on the main page. (Not working)
 #### Architecture Diagram
-![Architecture Diagram]()
+![Architecture Diagram](/images/architecture_diagram.png)
 
 ## Unresolved Bugs/Issues
 * Edit date (no functionality)
